@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:startColor="#6D1CB0"
+                android:endColor="#D946EF"
+                android:angle="315" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_turbo_fg" />
+</layer-list>
